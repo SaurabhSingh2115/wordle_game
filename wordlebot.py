@@ -64,12 +64,12 @@ def bot_attempt() -> bool:
         if not words: break
             
         guess: str = random.choice(words)
-        print(f"I am going to guess {guess}")
+        print(f"Word guessed: {guess}")
         
         state: wordleserver.GameState = wordleserver.make_guess(guess)
         feedback: str = state["history"][-1]["feedback"]
         
-        print(f"I got the feedback: {feedback}")
+        print(f"Feedback received: {feedback}")
         
         if feedback == "💚💚💚💚💚":
             print("Victory!")

@@ -1,6 +1,1 @@
-{
-  "answer": "APPLE",
-  "guesses": 0,
-  "history": [],
-  "status": "playing"
-}
+{"answer": "ITCHY", "guesses": 4, "history": [{"guess": "LEARS", "feedback": "\ud83e\ude76\ud83e\ude76\ud83e\ude76\ud83e\ude76\ud83e\ude76"}, {"guess": "JUMBO", "feedback": "\ud83e\ude76\ud83e\ude76\ud83e\ude76\ud83e\ude76\ud83e\ude76"}, {"guess": "DIGHT", "feedback": "\ud83e\ude76\ud83d\udc9b\ud83e\ude76\ud83d\udc9a\ud83d\udc9b"}, {"guess": "ITCHY", "feedback": "\ud83d\udc9a\ud83d\udc9a\ud83d\udc9a\ud83d\udc9a\ud83d\udc9a"}], "status": "won"}
